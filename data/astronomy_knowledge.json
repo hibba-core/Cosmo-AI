@@ -1,0 +1,66 @@
+[
+    {
+        "category": "Solar System",
+        "title": "The Solar System",
+        "text": "The Solar System consists of the Sun and the objects gravitationally bound to it, including eight planets, their moons, dwarf planets, asteroids and comets. The planets orbit the Sun in elliptical paths. The four inner planets are predominantly rocky, while the outer planets are giant planets.",
+        "sources": [
+            "https://science.nasa.gov/solar-system/"
+        ]
+    },
+    {
+        "category": "Planetary Science",
+        "title": "Why Pluto is a Dwarf Planet",
+        "text": "The International Astronomical Union's 2006 definition describes a planet as an object that orbits the Sun, is nearly round because of its own gravity, and has cleared the neighbourhood around its orbit. Pluto meets the first two criteria but has not cleared its orbital neighbourhood, so it is classified as a dwarf planet.",
+        "sources": [
+            "https://www.iau.org/public/themes/pluto/"
+        ]
+    },
+    {
+        "category": "Stars",
+        "title": "How Stars Form",
+        "text": "Stars form in large clouds of gas and dust called molecular clouds. Gravity causes parts of a cloud to collapse and heat up, forming a protostar. When the core becomes hot and dense enough for sustained hydrogen fusion, the object becomes a star.",
+        "sources": [
+            "https://science.nasa.gov/universe/stars/"
+        ]
+    },
+    {
+        "category": "Galaxies",
+        "title": "The Milky Way Galaxy",
+        "text": "The Milky Way is the galaxy that contains our Solar System. It is a barred spiral galaxy with a central region, a disk containing spiral structure, and a surrounding halo. The Solar System is located in the galaxy's disk, far from its centre.",
+        "sources": [
+            "https://science.nasa.gov/universe/galaxies/"
+        ]
+    },
+    {
+        "category": "Black Holes",
+        "title": "What is a Black Hole?",
+        "text": "A black hole is a region of space where gravity is so strong that nothing, including light, can escape from within its event horizon. Black holes can form when the cores of sufficiently massive stars collapse. The event horizon is the boundary beyond which escape is impossible.",
+        "sources": [
+            "https://science.nasa.gov/universe/black-holes/"
+        ]
+    },
+    {
+        "category": "Cosmology",
+        "title": "The Big Bang Model",
+        "text": "The Big Bang model describes the expansion of the universe from an extremely hot, dense early state. It does not describe an explosion into pre-existing empty space. Evidence includes the expansion of the universe, the cosmic microwave background, and the observed abundance of light elements.",
+        "sources": [
+            "https://science.nasa.gov/universe/"
+        ]
+    },
+    {
+        "category": "Space Telescopes",
+        "title": "James Webb Space Telescope",
+        "text": "The James Webb Space Telescope is a space observatory designed primarily to observe infrared light. Its observations help scientists study early galaxies, star and planet formation, and the atmospheres of some exoplanets. Webb is an international mission led by NASA with ESA and CSA partnerships.",
+        "sources": [
+            "https://science.nasa.gov/mission/webb/"
+        ]
+    },
+    {
+        "category": "Planetary Science",
+        "title": "Mars",
+        "text": "Mars is the fourth planet from the Sun. It is a rocky planet with a thin atmosphere, polar ice caps, volcanoes, canyons and evidence that liquid water existed on its surface in the past. Robotic missions study its geology, climate and potential habitability.",
+        "sources": [
+            "https://science.nasa.gov/mars/"
+        ]
+    }
+]
