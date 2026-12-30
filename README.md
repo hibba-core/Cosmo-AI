@@ -194,4 +194,4 @@ Deployment on Streamlit Community Cloud is planned.
 
 ## Developer
 
-Developed by Dua as an individual CCP project.
+Developed by Hibba for a particularCCP.
