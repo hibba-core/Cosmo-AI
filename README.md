@@ -194,4 +194,4 @@ Deployment on Streamlit Community Cloud is planned.
 
 ## Developer
 
-Developed by Hibba for a particularCCP.
+Developed by Hibba for a particular CCP.
