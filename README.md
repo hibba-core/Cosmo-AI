@@ -190,7 +190,7 @@ Cosmo AI is intended for educational and general informational purposes. Its res
 
 ## Deployment
 
-Deployment on Streamlit Community Cloud is planned.
+Deployment on Streamlit Community Cloud is done.
 
 ## Developer
 
